@@ -18,7 +18,7 @@ export const urls = {
 export const socialUrls = {
   github: 'https://github.com/gokulkrishh/subs.is',
   help: 'mailto:support@subs.is',
-  twitter: 'https://twitter.com/gokul_i',
+  twitter: 'https://x.com/gokulkrishh',
 };
 
 export const email = {
